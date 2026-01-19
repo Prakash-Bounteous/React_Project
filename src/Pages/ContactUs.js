@@ -1,0 +1,13 @@
+import React from 'react'
+
+const ContactUs = () => {
+  return (
+    <div>
+      <h1>
+      <h1> <center>Contact us Page</center></h1>
+      </h1>
+    </div>
+  )
+}
+
+export default ContactUs
